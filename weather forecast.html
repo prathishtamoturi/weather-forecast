@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hyderabad Weather App</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #cfefff;
+    background-image: linear-gradient(to bottom, #87CEEB, white);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 20px;
+}
+
+h1{
+    color: #0b4f8a;
+}
+
+.weather-card{
+    width: 450px;
+    padding: 15px;
+    background-image: linear-gradient(to right, #4facfe, #00c6ff);
+    color: white;
+    border: 2px solid white;
+}
+
+.icon{
+    font-size: 50px;
+    animation: float 2s infinite;
+}
+
+@keyframes float{
+    0%{transform: translateY(0px);}
+    50%{transform: translateY(-8px);}
+    100%{transform: translateY(0px);}
+}
+
+.forecast{
+    margin-top: 20px;
+    padding: 15px;
+    background-image: radial-gradient(circle, white, #d9f0ff);
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th{
+    background-color: #b7d7f0;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Hyderabad Weather App</h1>
+
+<div class="weather-card">
+
+<div class="icon">☀️</div>
+
+<h2>Current Weather</h2>
+
+<p><b>Location:</b> Hyderabad</p>
+<p><b>Temperature:</b> 33°C</p>
+<p><b>Condition:</b> Sunny</p>
+
+</div>
+
+<div class="forecast">
+
+<h2>7-Day Forecast</h2>
+
+<table>
+
+<tr>
+<th>Day</th>
+<th>Weather</th>
+<th>Temperature</th>
+</tr>
+
+<tr>
+<td>Monday</td>
+<td>Sunny</td>
+<td>33°C</td>
+</tr>
+
+<tr>
+<td>Tuesday</td>
+<td>Partly Cloudy</td>
+<td>32°C</td>
+</tr>
+
+<tr>
+<td>Wednesday</td>
+<td>Cloudy</td>
+<td>31°C</td>
+</tr>
+
+<tr>
+<td>Thursday</td>
+<td>Rain</td>
+<td>29°C</td>
+</tr>
+
+<tr>
+<td>Friday</td>
+<td>Thunderstorm</td>
+<td>28°C</td>
+</tr>
+
+<tr>
+<td>Saturday</td>
+<td>Partly Cloudy</td>
+<td>32°C</td>
+</tr>
+
+<tr>
+<td>Sunday</td>
+<td>Sunny</td>
+<td>34°C</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>
